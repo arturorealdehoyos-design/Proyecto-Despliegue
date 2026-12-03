@@ -1,0 +1,11 @@
+Flask
+memory_profiler
+pandas
+scikit-learn
+matplotlib
+numpy
+seaborn
+folium
+geopy
+tqdm
+imgkit
